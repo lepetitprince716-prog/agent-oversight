@@ -15,7 +15,7 @@
     "status": "blocked",
     "labels": ["repo:widgets", "wait:decision"],
     "assignee": "agent-2",
-    "notes": "卡点：等你合并 PR #14｜下一步：close the task",
+    "notes": "blocker: waiting for you to merge PR #14",
     "updated_at": "2026-11-10T15:30:00Z"
   },
   {
