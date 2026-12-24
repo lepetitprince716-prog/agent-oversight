@@ -71,7 +71,7 @@ kind labels in Chinese).
 
 ```text
 4 waiting on you, oldest 12 days. 9 drifts. 1 unchecked.
-decide task-c3d4 Cache the schema lookup — 等你合并 PR #14 (6d)
+decide task-c3d4 Cache the schema lookup — waiting for you to merge PR #14 (6d)
 review task-a1b2 Retry uploads on timeout — waiting for you to merge PR #12 (12d)
 ...
 ```
@@ -480,9 +480,8 @@ a measured cost: see the Limits section of [docs/method.md](docs/method.md).
 python3 -m unittest discover -s tests
 ```
 
-The tests need neither `bd`, `gh`, `git` nor the network. Commits go through the privacy
-guard in [PRIVACY.md](PRIVACY.md), and CI runs the tests and the same scan on every push and
-pull request.
+The tests need only Python and `git`. CI runs them, the privacy scan ([PRIVACY.md](PRIVACY.md)) and
+the commit check on every push and pull request.
 
 ## License
 

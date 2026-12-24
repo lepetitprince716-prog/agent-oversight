@@ -116,7 +116,7 @@ class DigestCommandTest(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertEqual(lines[0], "4 waiting on you, oldest 12 days. 9 drifts. 1 unchecked.")
         self.assertEqual(len(lines), 10)
-        self.assertEqual(lines[1], "decide task-c3d4 Cache the schema lookup — 等你合并 PR #14 (6d)")
+        self.assertEqual(lines[1], "decide task-c3d4 Cache the schema lookup — waiting for you to merge PR #14 (6d)")
         self.assertEqual(lines[-1], "... and 5 more: run oversight reconcile")
 
     def test_max_option_and_exit_code_of_clean_scenario(self):
@@ -143,7 +143,7 @@ class Utf8OutputTest(unittest.TestCase):
                 "--now", NOW, "digest",
             ])
         self.assertEqual(code, 1)
-        self.assertIn("等你合并 PR #14 (6d)", raw.getvalue().decode("utf-8"))
+        self.assertIn("waiting for you to merge PR #14 (6d)", raw.getvalue().decode("utf-8"))
         self.assertIn(" — ", raw.getvalue().decode("utf-8"))
 
 
